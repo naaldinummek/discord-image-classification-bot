@@ -1,0 +1,2 @@
+0 Clean air
+1 Polluted air
